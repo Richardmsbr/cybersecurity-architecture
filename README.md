@@ -1,14 +1,16 @@
 # Cybersecurity Architecture & Defense Strategies
 
-A comprehensive collection of production-grade security architectures, threat models, incident response playbooks, and defensive strategies. Built from real-world experience securing enterprise systems and responding to advanced persistent threats.
+A personal study collection of security architecture, threat models, incident response playbooks, and defensive strategies — compiled as learning material and reference.
+
+> **Note — this is a personal study & reference repository.** It is learning material I maintain to study security architecture, threat modeling, and defense. It is **not** a service I offer, **not** a claim of professional penetration-testing or incident-response experience, and **not** a claim that I operated these systems in production. My professional focus is software engineering, AI, and solutions architecture — this repository reflects study, not offensive work performed.
 
 ---
 
 ## Overview
 
-This repository provides battle-tested security patterns, threat modeling frameworks, and infrastructure-as-code for building secure systems. Each component includes attack vectors, detection strategies, mitigation controls, and compliance mappings.
+This repository collects security patterns, threat-modeling frameworks, and infrastructure-as-code references for studying how secure systems are built and defended. Each component includes attack vectors, detection strategies, mitigation controls, and compliance mappings.
 
-**Target Audience**: Security Engineers, SOC Analysts, Penetration Testers, Security Architects, CISOs, and DevSecOps Engineers building or defending production systems.
+**Topics covered (for study & reference)**: threat modeling, security frameworks, incident response, cloud security, and defensive architecture.
 
 ---
 
